@@ -64,4 +64,117 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-VideoWise is a company surfaced via the API Evangelist harvest backlog (source: vc-portfolio; backed by founder-collective) and added to the network as a stub for full-pipeline profiling.
+VideoWise provides a video commerce platform enabling ecommerce brands and retailers to import, organize, clip, and reuse videos and user‑generated content across ads, product pages, social, and campaigns. It offers detailed analytics on engagement, clicks, conversions, revenue, and attribution, along with advanced permissions, multi‑store support, and collaboration tools for enterprise teams. The platform integrates with Shopify, Instagram, TikTok, and other channels, helping businesses drive sales through shoppable video experiences.
+
+**Areas:** Video Commerce · E-commerce · Shoppable Video · Analytics · Enterprise
+
+## VideoWise on APIs.io
+
+Everything profiled for VideoWise is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/videowise/](https://apis.io/providers/videowise/)** — or go straight to one of the APIs or properties below.
+
+### APIs (2)
+
+- [Product API](https://apis.io/apis/videowise/product-api/) — Authenticate, import products, upload media, and read live shopping analytics.
+- [VideoWise API](https://apis.io/apis/videowise/videowise-api/) — VideoWise API as documented publicly. Contract generated from the documentation by API Evangelist (2026-12-25); not the provider's own document.
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### JSON Schema (3)
+
+The data models the API reads and writes.
+
+- [DeleteExternalProductV1V1IdResponse](https://apis.io/schemas/videowise/videowise-delete-external-product-v1-v1-id-response/)
+- [GetExternalAnalyticsV1LiveStreamsLsidResponse](https://apis.io/schemas/videowise/videowise-get-external-analytics-v1-live-streams-lsid-response/)
+- [GetExternalProductV1V1IdResponse](https://apis.io/schemas/videowise/videowise-get-external-product-v1-v1-id-response/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Videowise Context](https://apis.io/jsonld/videowise/videowise-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [VideoWise API Rules](https://apis.io/rules/videowise/videowise-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [VideoWise Authentication](https://apis.io/security/videowise/videowise-authentication/)
+- [VideoWise Domain Security](https://apis.io/security/videowise/videowise-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://videowise.com)
+- [Documentation](https://docs.videowise.com/)
+- [Support](https://help.videowise.com/)
+- [Blog](https://videowise.com/blog)
+- [Terms of service](https://videowise.com/about-us/terms)
+- [Privacy policy](https://videowise.com/about-us/privacy)
+
+## API Evangelist rating
+
+**Kin Score 40.0** — developing · rubric 0.30.0 · scored 2026-12-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 64.3 |
+| Contract quality | 57.9 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 28.6 |
+| Access clarity | 17.0 |
+
+**Agent readiness 43.7** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | — |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | conformant |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/videowise/](https://apis.io/providers/videowise/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for VideoWise: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/videowise/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
